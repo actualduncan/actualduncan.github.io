@@ -55,6 +55,10 @@ h2 {
   font-size: 0.75rem;
 }
 
+main a {
+  overflow-wrap: anywhere;
+}
+
 .intro {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 10rem;
